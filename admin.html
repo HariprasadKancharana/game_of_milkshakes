@@ -1,0 +1,132 @@
+<html>
+	<head>
+		<style>
+			body {
+			  text-align: center;
+			  display: flex;
+			  align-items: center;
+			  justify-content: center;
+			  background-repeat: no-repeat;
+			  background-position: center;
+			  background-size: cover;
+			  overflow: hidden;
+			}
+		
+			#login-container {
+			  box-sizing: border-box;
+			  box-shadow: 10px 10px 10px 10px golD;
+			  padding: 20px;
+			  border-radius: 1cm;
+			  max-width: 25%;
+			  max-height: 60%;
+			  width: 100%;
+			  margin-top: 4%;
+			}
+		
+			h2 {
+			  color: #fff;
+			}
+			h1 {
+			  color: #fff;
+			}
+		
+			label {
+			  display: block;
+			  margin-bottom: 8px;
+			  color: navajowhite;
+			  text-align: left;
+			}
+		
+			input {
+			  width: 100%;
+			  padding: 8px;
+			  margin-bottom: 16px;
+			  box-sizing: border-box;
+			  border: 1px solid #ccc;
+			  border-radius: 4px;
+			}
+		
+			button {
+			  background-color: #4caf50;
+			  color: #fff;
+			  padding: 10px 15px;
+			  border: none;
+			  border-radius: 4px;
+			  cursor: pointer;
+			}
+		
+			button:hover {
+			  font-size: 20px;
+			}
+		
+			a {
+			  text-decoration: none;
+			  font-size: 20px;
+			  color: rgb(232, 57, 200);
+			}
+		
+			p {
+			  color: rgb(255, 255, 255);
+			  font-size: 20px;
+			}
+		
+			h3 {
+			  position: absolute;
+			  top: 10px;
+			  color: white;
+			  font-size: 60px;
+			}
+		
+			#back-login {  
+			  position: fixed;
+			  top: 10px;
+			  left: 10px; 
+			  padding: 10px 15px; 
+			  background-color: #f00;
+			  color: #fff;
+			  border: none; 
+			  border-radius: 4px;
+			  cursor: pointer;
+			  z-index: 1; 
+			}
+		
+		  </style>
+	<body background="adminlogin.jpg">
+		<div id="login-container">
+			<h1>ADMIN LOGIN</h1>
+		<a href="index.html"><button id="back-login">BACK</button></a> <br>
+
+		<form onsubmit="return validateForm()">
+                        <div>
+			<font size=3 color="blur"><label>USERNAME</label></font><br>
+			<input type="text" name="a1" class="f" id="f1"placeholder="enter your username" size="50"required>
+			</div><br>
+			<div>
+				<font size=3 ><label>PASSWORD:</label></font><br>
+				<input type="password" name="a2"class="password" placeholder="enter password" id="d1"size="50"required>
+			</div><br><br>
+<div class="submit">
+				<input type="submit" value="LOGIN">
+				</div>
+               				
+		</form>
+		
+		<script>
+			function validateForm() {
+				var username = document.getElementById("f1").value;
+				var password = document.getElementById("d1").value;
+				var validUsername = "HARIPRASAD"; 
+				var validPassword = "KANCHARANA"; 
+				if (username === validUsername && password === validPassword) 
+				{
+					alert( "ADMIN LOGIN SUCCESSULL");
+					window.open('index2.jsp');				 } 
+				else
+				{	
+					alert( "Invalid username or password");
+				}
+			}
+		</script>
+ 
+	</body>
+</html>

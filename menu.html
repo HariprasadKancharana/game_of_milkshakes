@@ -1,0 +1,211 @@
+<html>
+<head>
+    <script src="jquery.js"></script>
+ <style>
+
+div{
+    float: left;
+    padding-right: 1%;
+    padding-bottom: 1%;
+    
+} 
+img{
+    width: 300px;
+    height: 300px;
+  
+}
+h3{
+    text-align: justify;
+    font-style: italic;
+}
+input{
+    margin-left: 100px;
+}
+.first{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-left: 2px;
+}
+h3,h4{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+img:hover{
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.5);
+    width:280px;
+    height:280px;
+
+}
+h1{
+    font-size: 70px;
+   margin-top: 5px;
+   color:white;
+   background-color: rgba(0,0,0,0.5);
+   text-align: center;
+   margin-bottom: 5px;
+}
+
+ </style>
+</head>
+<body >
+    <form id="f1" action="a1.jsp" method="POST">
+        <input type="hidden" id="t1" name="t1" value="">
+        <input type="hidden" id="t2" name="t2" value="">
+        
+    </form>
+    <form id="f2" action="buy.jsp" method="POST">
+        <input type="hidden" id="t3" name="t3" value="">
+        <input type="hidden" id="t4" name="t4" value="">
+    </form>
+    <script>
+        $(document).ready(function() {
+            // Attach click event handler to a static parent element (document in this case)
+            $(document).on('click', '.buy', function() {
+                var c = $(this).data('ff');
+                var d = $(this).data('cc');
+                $("#t3").val(c);
+                $("#t4").val(d);
+                $("#f2").submit();
+            });
+        });
+        </script>
+    <h1>GAME OF MILKSHAKES</h1>
+    <div class="first">
+    <div class="rr">
+    <img src="chocolate.jpg">
+    <h3>Chocolate milkshake</h3>
+    <h4>Price = RS 100.00</h4>
+    <button class="cart" data-ff="Chocolate milkshake" data-cc="100">Add TO Cart</button>
+    <button class="buy" data-ff="Chocolate milkshake" data-cc="100">BUY</button>
+    </div>
+    <div class="rr">
+        <img src="strawberry-milkshake1.jpg">
+        <h3>Strawberry milkshake</h3>
+        <h4>Price = RS 80.00</h4>
+        <input type="button" value="Add To Cart"  class="add" data-ff="Strawberry milkshake" data-cc="80">
+    </div>
+<div class="rr">
+    <img src="orea1.jpg">
+    <h3>Orea milkshake</h3>
+    <h4>Price = RS 180.00</h4>
+   <input type="button" value="Add To Cart" class="add"  data-ff="Orea milkshake" data-cc="180">
+</div>
+<div class="rr">
+    <img src="white russian.jpg">
+    <h3>White-russian milkshake</h3>
+    <h4>Price =RS 90.00</h4>
+    <input type="button" value="Add To Cart"  class="add" data-ff="White-russian milkshake" data-cc="90"></div>
+
+<div class="rr">
+    <img src="Boozy-Peppermint-jpg.jpg">
+    <h3>Peppermint milkshake</h3>
+    <h4>Price = 90.00</h4>
+    <input type="button" value="Add To Cart"  class="add" data-ff="Peppermint milkshake" data-cc="90"></div>
+</div>
+<div class="first">
+<div class="rr">
+    <img src="chocalatestrawberry.jpg">
+    <h3>Chocolate-strawberry milkshake</h3>
+    <h4>Price = RS 130.00</h4>
+    <input type="button" value="Add To Cart"  class="add" data-ff="Chocolate-Strawberry milkshake" data-cc="130">
+</div>
+<div class="rr">
+    <img src="mango.jpg">
+    <h3>Mango milkshake</h3>
+    <h4>Price = RS 60.00</h4>
+    <input type="button" value="Add To Cart" class="add" data-ff="Mango milkshake" data-cc="60">
+</div>
+<div class="rr">
+    <img src="chocolate banana.jpg">
+    <h3>Chocolate-banana milkshake</h3>
+    <h4>Price = RS 120.00</h4>
+    <input type="button" value="Add To Cart" class="add" data-ff="Chocolate-banana milkshake" data-cc="120">
+</div>
+<div class="rr">
+    <img src="cherry.jpg">
+    <h3>cherry milkshake</h3>
+    <h4>Price = RS 110.00</h4>
+    <input type="button" value="Add To Cart" class="add" data-ff="cherry milkshake" data-cc="110">
+</div>
+<div class="rr">
+    <img src="chocolate-custard-milkshake.jpg">
+    <h3>Chocolate-custard milkshake</h3>
+    <h4>Price = RS 130.00</h4>
+    <input type="button" value="Add To Cart" class="add" data-ff="Chocolate-custard milkshake" data-cc="130">
+</div></div>
+<div class="first">
+<div class="rr6">
+    <img src="coffee-milkshake-square.jpg">
+    <h3>Coffee  milkshake</h3>
+    <h4>Price = RS 150.00</h4>
+    <input type="button" value="Add To Cart" class="add" data-ff="Coffee milkshake" data-cc="150">
+</div>
+<div class="rr">
+    <img src="cotton-candy-milkshakes2587.jpg">
+    <h3>Cotton-candy milkshake</h3>
+    <h4>Price = RS 130.00</h4>
+   <input type="button" value="Add To Cart" class="add" data-ff="Cotton-candy milkshake" data-cc="130"></div>
+<div class="rr">
+    <img src="frozen-white-chocolate-milkshake-1.jpg">
+    <h3>Frozen-chocolate milkshake</h3>
+    <h4>Price = RS 110.00</h4>
+     <input type="button" value="Add To Cart" class="add" data-ff="Frozen-chocolate milkshake" data-cc="101">
+</div>
+<div class="rr">
+    <img src="Morning-Matcha-Milkshake-2.jpg">
+    <h3>Mint milkshake</h3>
+    <h4>Price = RS 70.00</h4>
+    <input type="button" value="Add To Cart"  class="add" data-ff="Mint milkshake" data-cc="70">
+</div>
+<div class="rr">
+    <img src="icecreamstra.jpg">
+    <h3>Iceceram-strawberry milkshake</h3>
+    <h4>Price = RS 160.00</h4>
+    <input type="button" value="Add To Cart" class="add" data-ff="Iceceram-strawberry milkshake" data-cc="160"></div>
+</div>
+<div class="first">
+    <div class="rr">
+        <img src="orange.jpeg">
+        <h3>Orange  milkshake</h3>
+        <h4>Price = RS 70.00</h4>
+        <input type="button" value="Add To Cart" class="add" data-ff="Orange milkshake" data-cc="70">
+    </div>
+    <div class="rr">
+        <img src="blueberry.jpg">
+        <h3>Blueberry milkshake</h3>
+        <h4>Price = RS 140.00</h4>
+       <input type="button" value="Add To Cart" class="add" data-ff="Blueberry milkshake" data-cc="140">
+    </div>
+    <div class="rr">
+        <img src="kitkatmilkshake.jpg">
+        <h3>Kitkat milkshake</h3>
+        <h4>Price = RS 120.00</h4>
+       <input type="button" value="Add To Cart" class="add" data-ff="Kitkat milkshake" data-cc="120">
+    </div>
+    <div class="rr">
+        <img src="applepie.webp">
+        <h3>Apple milkshake</h3>
+        <h4>Price = RS 120.00</h4>
+      <input type="button" value="Add To Cart" class="add" data-ff="Apple milkshake" data-cc="120">
+    </div>
+    <div class="rr">
+        <img src="butterscotch.jpeg">
+        <h3>Butterscotch milkshake</h3>
+        <h4>Price = RS 140.00</h4>
+        <input type="button" value="Add To Cart" class="add" data-ff="Butterscotch milkshake" data-cc="140" ></div>
+    </div>
+    <script>
+        $(document).ready(function() {
+            // Attach click event handler to a static parent element (document in this case)
+            $(document).on('click', '.cart', function() {
+                var a = $(this).data('ff');
+                var b = $(this).data('cc');
+                $("#t1").val(a);
+                $("#t2").val(b);
+                $("#f1").submit();
+            });
+        });
+</script>
+</body></html>

@@ -1,0 +1,20 @@
+<web-app>
+<servlet>
+	<servlet-name>First</servlet-name>
+	<servlet-class>reg</servlet-class>
+</servlet>
+<servlet-mapping>
+	<servlet-name>First</servlet-name>
+	<url-pattern>/reg</url-pattern>
+</servlet-mapping>
+
+<servlet>
+	<servlet-name>Third</servlet-name>
+	<servlet-class>contactus</servlet-class>
+</servlet>
+<servlet-mapping>
+	<servlet-name>Third</servlet-name>
+	<url-pattern>/contact</url-pattern>
+</servlet-mapping>
+
+</web-app>

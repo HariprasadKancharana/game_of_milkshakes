@@ -1,0 +1,73 @@
+<html>
+<head>
+    <style>
+        label{
+            display: block;
+            margin-bottom: 8px;
+            color: rgb(52, 229, 229);
+            font-size: 20px;
+            margin-top: 5px;
+            
+        }
+        body{
+            background-image: url(dec2.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: top;
+            
+        }
+        h1{
+           text-align: center;
+        }
+        div{
+            box-sizing: border-box;
+            box-shadow: 10px 10px 10px 10px black;
+            border-radius: 20px;
+            width: 500px;
+            padding: 20px;
+        }
+        .a{
+            margin-left: 500px;
+            margin-top: 20px;
+        }
+        .b{
+            width: 400px;
+        }
+    </style>
+
+</head>
+<body>
+   
+    <div class="a">
+        <form action="PLACEORDER.HTML">
+    <h1>ORDER NOW</h1>
+    <label for="name">Customer Name:</label>
+    <input type="text" id="name" placeholder="ENTER NAME"  class="b" required>
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone"  placeholder="ENTER YOUR PHONE NUMBER" pattern="[0-9]{10}" class="b" required max="10" min="10">
+    <label for="email">Email Id:</label>
+    <input type="email" id="email" placeholder="ENTER YOUR EMAIL ID" class="b" required>
+    <label for="DOOR">Door N.o:</label>
+    <input type="text" id="DOOR" placeholder="ENTER YOUR DOOR NUMBER" class="b" required>
+    <label for="street">street Name:</label>
+    <input type="text" id="street" placeholder="ENTER YoUR STREET NAME" class="b" required>
+    <label for="VILLAGE">Village Name:</label>
+    <input type="text" id="VILLAGE" placeholder="ENTER YOUR VILLAGE NAME" class="b" required>
+   
+    <label for="pin">Quantity:</label>
+    <input type="number" id="pin" placeholder="ENTER QUANTITY"  class="b"  required onblur="fun()"><BR>
+    <label for="price">Price</label>
+    <input type="number" id="price" class="b" disabled>
+    <label for="CITY">City Name:</label>
+    <input type="text" id="CITY" placeholder="ENTER NEAR CITY NAME" class="b" required>
+   <input type="submit" value="PLACE ORDER" style="margin-top: 20px;margin-left: 200px;"></form>
+    </div>
+
+</body>
+<script>
+    function fun(){
+        var a=parseInt(document.getElementById("pin").value);
+        document.getElementById("price").value=a*70;
+    }
+</script>
+</html>

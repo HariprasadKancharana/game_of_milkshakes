@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      overflow: hidden;
+    }
+
+    #login-container {
+      box-sizing: border-box;
+      box-shadow: 10px 10px 10px 10px red;
+      padding: 20px;
+      border-radius: 1cm;
+      max-width: 25%;
+      max-height: 60%;
+      width: 100%;
+      margin-top: 10%;
+    }
+
+    h2 {
+      color: #fff;
+    }
+    h1 {
+      color: #fff;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      color: navajowhite;
+      text-align: left;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 16px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button {
+      background-color: #4caf50;
+      color: #fff;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      font-size: 20px;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 20px;
+      color: rgb(232, 57, 200);
+    }
+
+    p {
+      color: rgb(255, 255, 255);
+      font-size: 20px;
+    }
+
+    h3 {
+      position: absolute;
+      top: 10px;
+      color: white;
+      font-size: 60px;
+    }
+
+    
+    #admin-login {
+      position: fixed; 
+      top: 10px;
+      right: 10px;  
+      background-color: #f00; 
+      color: #fff; 
+      z-index: 1; 
+    }
+    #back-login {  
+      position: fixed;
+      top: 10px;
+      left: 10px; 
+      padding: 10px 15px; 
+      background-color: #f00;
+      color: #fff;
+      border: none; 
+      border-radius: 4px;
+      cursor: pointer;
+      z-index: 1; 
+    }
+
+  </style>
+</head>
+<body background="loginshake-modified.jpg">
+  <h3>GAME OF MILKSHAKE</h3>
+
+  <a href="admin.html"><button id="admin-login">Admin Login</button></a> <br>
+  <a href="index.html"><button id="back-login">BACK</button></a> <br>
+
+  <div id="login-container">
+    <h1>Login</h1>
+    <form action="login.jsp">
+      <label for="username">Username:</label>
+      <input type="text" id="username" required name="t2">
+      <br>
+      <label for="password">Password:</label>
+      <input type="password" id="password" required name="t4">
+      <br>
+      <a href="forgot.jsp"><h2>forgetpassword?</h2></a>
+      <button type="submit">Login</button>
+    </form>
+    <p>Don't have an account? <a href="register.html">Click here</a></p>
+  </div>
+</body>
+</html>

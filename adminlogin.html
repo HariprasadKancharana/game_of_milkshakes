@@ -1,0 +1,39 @@
+<html>
+<head>
+    <title>admin home page</title>
+</head>
+    <body>
+		<div>
+			<h1>ADMIN LOGIN</h1>
+		<form onsubmit="validateForm()">
+            <div>
+			<label>USERNAME</label><br>
+			<input type="text"  class="f" id="f1"placeholder="enter your username" size="50"required>
+			</div><br>
+			<div>
+			<label>PASSWORD:</label><br>
+				<input type="password" class="password" placeholder="enter password" id="d1"size="50"required>
+			</div><br><br>
+            <div class="submit">
+				<input type="submit" value="LOGIN">
+				</div>
+            </form>
+            <script>
+			function validateForm() {
+				var username = document.getElementById("f1").value;
+				var password = document.getElementById("d1").value;
+				var validUsername = "admin"; 
+				var validPassword = "admin"; 
+				if (username === validUsername && password === validPassword) 
+				{
+					alert( "ADMIN LOGIN SUCCESSULL");
+					window.open('home.html');
+ 			 } 
+				else
+				{	
+					alert( "Invalid username or password");
+				}
+			}
+		</script>
+</body>
+</html>

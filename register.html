@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+
+
+
+<head>
+    <style>
+      
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color:white;
+            text-align: left;
+            
+         
+        }
+        form{
+           margin-left: 600px;
+           box-shadow: 20px 20px 20px rgba(250,250,250,0.5);
+           border-style: groove;
+           display: inline-block;
+           border-radius: 20px;
+           margin-top: 50px;
+           color:white;
+           padding: 20px;
+        }
+        input {
+           
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+            
+        body{
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+      h1{
+        color:white;
+        background-color: rgba(0,0,0,0.5);
+        font-style: oblique;
+        
+      }
+      .size{
+        width: 370px;
+      }
+    </style>
+    
+</head>
+<body background="reg.jpg">
+    <form action="reg" method="post">
+   
+    <h1 style="text-align:center">SIGN UP</h1>
+    
+         <label for="username">username:</label>
+        <input type="text" id="username" required class="size" name="t1">
+         <label for="email id">Email Id:</label>
+        <input type="email" id="email id" required class="size" name="t3">
+        <label for="password">Password:</label>
+        <input type="password" id="password" required class="size" name="t4">
+        <label for="confirm password">Confirm-Password:</label>
+        <input type="password" id="Confirm password" required class="size" name="t5">
+        <label for="number">MOBILE NUMBER:</label>
+	<input type="tel" id="number" required class="size" pattern="[0-9]{10}" class="b" required max="10" min="10" name="t6"><br>
+        <input type="submit" value="Sign Up" style="margin-left: 100px;margin-top: 10px;width: 200PX;">
+
+
+     
+   
+</form>
+        
+</body>
+</html>
